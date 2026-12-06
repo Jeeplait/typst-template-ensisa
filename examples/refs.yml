@@ -1,0 +1,12 @@
+espressif-esp32:
+  type: Web
+  title: ESP32 Series Datasheet
+  author: Espressif Systems
+  url: https://www.espressif.com/en/products/socs/esp32
+
+mqtt-spec:
+  type: Report
+  title: MQTT Version 5.0
+  author: OASIS
+  date: 2019
+  url: https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html
